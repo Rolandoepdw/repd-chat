@@ -1,0 +1,13 @@
+target/
+build/
+dist/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+.DS_Store
